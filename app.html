@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Study Forest</title>
+<link rel="icon" href="icons/32.png">
+<link rel="stylesheet" href="app.css">
+<script src="view.js"></script>
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<main class="scene">
+  <canvas id="canvas" role="img" aria-label="Your forest"></canvas>
+  <div class="hud">
+    <div id="clock" class="clock" role="timer" aria-label="Session time"></div>
+    <p id="status" class="status"></p>
+    <div class="controls">
+      <button id="toggle" class="primary" type="button">Start studying</button>
+      <button id="end" class="quiet" type="button" hidden>End session</button>
+    </div>
+  </div>
+  <div id="tip" class="tip" hidden></div>
+</main>
+<aside class="panel">
+  <dl class="stats">
+    <div><dt>Today</dt><dd id="s-today"></dd></div>
+    <div><dt>Last 7 days</dt><dd id="s-week"></dd></div>
+    <div><dt>Streak</dt><dd id="s-streak"></dd></div>
+    <div><dt>Trees</dt><dd id="s-trees"></dd></div>
+  </dl>
+  <section class="todo" aria-labelledby="todo-h">
+    <h1 id="todo-h">To do</h1>
+    <form id="add">
+      <input id="new-task" type="text" maxlength="200" placeholder="Read chapter 4" aria-label="New task" autocomplete="off">
+      <button type="submit">Add task</button>
+    </form>
+    <ul id="tasks"></ul>
+    <p id="empty" class="empty">Add what you want to study, then press Study next to it. The time you spend is saved with the task.</p>
+  </section>
+  <footer>
+    <label>One tree every <select id="minutes"></select></label>
+    <label class="sky">Sky
+      <select id="sky">
+        <option value="auto">Follow clock</option><option value="dawn">Dawn</option><option value="day">Day</option><option value="dusk">Dusk</option><option value="night">Night</option>
+      </select>
+    </label>
+    <a id="open" href="app.html" target="_blank">Open full forest</a>
+  </footer>
+</aside>
+</body>
+</html>

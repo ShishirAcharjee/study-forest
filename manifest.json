@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Study Forest",
+  "version": "1.0.0",
+  "description": "A to-do list and study timer that grows a tree while you work. Keep studying and the trees become a forest.",
+  "minimum_chrome_version": "111",
+  "permissions": ["storage", "alarms", "notifications"],
+  "background": { "service_worker": "background.js", "type": "module" },
+  "action": {
+    "default_title": "Study Forest",
+    "default_popup": "app.html?view=popup",
+    "default_icon": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png" }
+  },
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" }
+}
